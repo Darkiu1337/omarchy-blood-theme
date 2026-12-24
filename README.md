@@ -11,9 +11,9 @@ omarchy theme install https://github.com/Darkiu1337/omarchy-blood-theme
 omarchy theme set "Blood"
 ```
 
-## Custom Papercraft Icon Templates (31 icons)
+## Custom Papercraft Icon Templates (32 icons)
 
-Omarchy keeps icon sets separate from themes (`~/.config/omarchy/icons/papercraft/`). All 31 custom `.svg.tpl` templates live in [`icons/papercraft/`](icons/papercraft/) and use Omarchy's native theme tokens (`icon_main`, `icon_main_end`, `icon_shadow`, `icon_body`, `icon_edge`, `icon_paper`, `icon_mark`, `icon_ink`), so they automatically recolor with **any** theme you switch to.
+Omarchy keeps icon sets separate from themes (`~/.config/omarchy/icons/papercraft/`). All 32 custom `.svg.tpl` templates live in [`icons/papercraft/`](icons/papercraft/) and use Omarchy's native theme tokens (`icon_main`, `icon_main_end`, `icon_shadow`, `icon_body`, `icon_edge`, `icon_paper`, `icon_mark`, `icon_ink`), so they automatically recolor with **any** theme you switch to.
 
 ![Custom Papercraft icons preview](icons-preview.png)
 
@@ -25,10 +25,10 @@ cp ~/.config/omarchy/themes/blood/icons/papercraft/*.svg.tpl ~/.config/omarchy/i
 omarchy icons set Papercraft
 ```
 
-> **Note:** For apps whose `.desktop` entry points to an absolute PNG path (e.g. `anigui`, `app.acervo.hc`, `dazedtl`, `nectarlink`, `opentabletdriver`), change `Icon=` to the matching named icon (without path/extension) in `~/.local/share/applications/`.
+> **Note:** For apps whose `.desktop` entry points to an absolute PNG path (e.g. `anigui`, `app.acervo.hc`, `dazedtl`, `nectarlink`, `opentabletdriver`), change `Icon=` to the matching named icon (without path/extension) in `~/.local/share/applications/`. If an app installed a static file in `~/.local/share/icons/hicolor/scalable/apps/<name>.svg`, remove that static file before running `omarchy icons set Papercraft` so the themed symlink takes effect.
 
 ### Included Icon Templates
-- **Apps & Launchers:** `migaki`, `cascade`, `app.acervo.hc`, `anomaly.darkline`, `anigui`, `dazedtl`, `nectarlink`, `opentabletdriver`, `opencode-dev`, `org.telegram.desktop`, `com.stremio.Stremio`, `onlyoffice-desktopeditors`, `zero-trust-orange`, `osu`, `org.polymc.PolyMC`, `hydra`, `io.github.Faugus.faugus-launcher`, `com.thisisgm.flea`
+- **Apps & Launchers:** `migaki`, `cascade`, `app.acervo.hc`, `anomaly.darkline`, `anigui`, `dazedtl`, `nectarlink`, `opentabletdriver`, `opencode-dev`, `org.telegram.desktop`, `com.stremio.Stremio`, `onlyoffice-desktopeditors`, `zero-trust-orange`, `osu`, `org.polymc.PolyMC`, `hydra`, `img-dzk`, `io.github.Faugus.faugus-launcher`, `com.thisisgm.flea`
 - **System & Dev Tools:** `utilities-system-monitor`, `nvtop`, `CMakeSetup`, `hwloc`, `java27-openjdk`, `applications-system`
 - **Qt Suite:** `assistant`, `designer`, `linguist`, `qdbusviewer`, `qv4l2`, `qvidcap`, `preferences-desktop-theme`
 
