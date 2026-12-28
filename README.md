@@ -11,9 +11,19 @@ omarchy theme install https://github.com/Darkiu1337/omarchy-blood-theme
 omarchy theme set "Blood"
 ```
 
-## Custom Papercraft Icon Templates (32 icons)
+## Rounded Corners
 
-Omarchy keeps icon sets separate from themes (`~/.config/omarchy/icons/papercraft/`). All 32 custom `.svg.tpl` templates live in [`icons/papercraft/`](icons/papercraft/) and use Omarchy's native theme tokens (`icon_main`, `icon_main_end`, `icon_shadow`, `icon_body`, `icon_edge`, `icon_paper`, `icon_mark`, `icon_ink`), so they automatically recolor with **any** theme you switch to.
+This setup uses Omarchy's smooth rounded corners (**`rounding = 6`**, **`rounding_power = 3`**), which also rounds the shell cards, menu, launcher, and notifications:
+
+```sh
+omarchy hyprland corners rounded
+```
+
+> `omarchy theme install` strips `*.lua` files from cloned theme repos for safety, so corner rounding isn't shipped as a `hyprland.lua` file—enable it with the command above (or set `decoration.rounding = 6` / `rounding_power = 3` in `~/.config/hypr/looknfeel.lua`).
+
+## Custom Papercraft Icon Templates (33 icons)
+
+Omarchy keeps icon sets separate from themes (`~/.config/omarchy/icons/papercraft/`). All 33 custom `.svg.tpl` templates live in [`icons/papercraft/`](icons/papercraft/) and use Omarchy's native theme tokens (`icon_main`, `icon_main_end`, `icon_shadow`, `icon_body`, `icon_edge`, `icon_paper`, `icon_mark`, `icon_ink`), so they automatically recolor with **any** theme you switch to.
 
 ![Custom Papercraft icons preview](icons-preview.png)
 
@@ -29,7 +39,7 @@ omarchy icons set Papercraft
 
 ### Included Icon Templates
 - **Apps & Launchers:** `migaki`, `cascade`, `app.acervo.hc`, `anomaly.darkline`, `anigui`, `dazedtl`, `nectarlink`, `opentabletdriver`, `opencode-dev`, `org.telegram.desktop`, `com.stremio.Stremio`, `onlyoffice-desktopeditors`, `zero-trust-orange`, `osu`, `org.polymc.PolyMC`, `hydra`, `img-dzk`, `io.github.Faugus.faugus-launcher`, `com.thisisgm.flea`
-- **System & Dev Tools:** `utilities-system-monitor`, `nvtop`, `CMakeSetup`, `hwloc`, `java27-openjdk`, `applications-system`
+- **System & Dev Tools:** `utilities-system-monitor`, `nvtop`, `CMakeSetup`, `hwloc`, `java27-openjdk`, `applications-system`, `nwg-look`
 - **Qt Suite:** `assistant`, `designer`, `linguist`, `qdbusviewer`, `qv4l2`, `qvidcap`, `preferences-desktop-theme`
 
 ## Palette (`colors.toml`)
